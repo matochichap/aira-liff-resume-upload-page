@@ -7,7 +7,7 @@
   },
   "dependencies": {
     "@line/liff": "^2.16.0",
-    "axios": "^1.4.0",
+    "axios": "^1.13.5",
     "caniuse-lite": "^1.0.30001517"
   },
   "devDependencies": {
